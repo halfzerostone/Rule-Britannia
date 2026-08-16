@@ -1,0 +1,37 @@
+﻿building_crystal_palace = {
+building_group = bg_monuments
+#icon은 차후 추가 
+expandable = no
+downsizeable = no
+unique = yes
+locator = "crystal_palce_locator"
+
+entity_not_constructed = { }
+	entity_under_construction = { "building_construction_skyscraper_entity" }
+	entity_constructed = { "wonder_eiffel_tower_01_entity"} # replace with crystal palace
+
+	city_gfx_interactions = {
+		clear_size_area = yes
+		size = 3
+	}
+
+	production_method_groups = {
+		pmg_base_building_eiffel_tower
+	}
+
+	unlocking_technologies = {
+		crystal_glass
+	}
+
+	required_construction = construction_cost_medium
+
+	potential = {
+		state_region = s:STATE_HOME_COUNTIES
+	}
+
+	ai_value = 10000
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_monuments.dds"
+
+ 	
+}

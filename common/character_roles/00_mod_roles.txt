@@ -1,0 +1,33 @@
+﻿character_role_prince_consort = {
+	texture = "gfx/interface/icons/character_role_icons/ruler.dds"
+	type = other
+	priority = 99
+
+	title_format = from_name
+	title_preposition = PREP_OF
+
+	character_modifier = {
+		character_popularity_add = 10
+	}
+}
+character_role_queen_consort = {
+	texture = "gfx/interface/icons/character_role_icons/ruler.dds"
+	type = other
+	priority = 99
+
+	title_format = from_name
+	title_preposition = PREP_OF
+
+	character_modifier = {
+		character_popularity_add = 10
+	}
+}
+character_role_coronation_guest = {
+	texture = "gfx/interface/icons/character_role_icons/ruler.dds"
+	type = other
+	priority = 98
+
+	title_format = from_name
+	title_preposition = PREP_OF
+
+}

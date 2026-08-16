@@ -1,0 +1,18 @@
+﻿on_monthly_pulse_country = {
+    on_actions = {
+		albert_visit_event
+	}
+}
+
+albert_visit_event = {
+	trigger = {
+		root.ruler = {
+			has_template = gbr_queen_victoria_template
+		}
+		year >=1839
+	}
+		events = {
+			marriage_of_victoria.1
+		}
+	
+}#이거 수정해야 함

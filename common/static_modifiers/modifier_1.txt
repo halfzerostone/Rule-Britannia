@@ -1,0 +1,77 @@
+﻿hannover_salic_law_ceased = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	country_authority_add = -50
+}
+modifier_ceased_salic_law = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	country_influence_mult =  -0.1
+}
+public_parade_modifier = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	interest_group_ig_petty_bourgeoisie_approval_add = 5
+	interest_group_ig_rural_folk_approval_add = 5
+	interest_group_ig_trade_unions_approval_add = 5
+}
+stpetersburg_jewel = {
+	icon = gfx/interface/icons/timed_modifier_icons/unused/modifier_explosion_positive.dds
+	country_prestige_add = 100
+	country_legitimacy_base_add = 15
+}
+goblan_tapi = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds
+	country_prestige_add = 100
+	country_infamy_decay_mult = 1
+}
+zolingen_blade = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_positive.dds
+	country_prestige_add = 100
+	unit_army_offense_mult = 0.2
+	unit_army_defense_mult = 0.2
+}
+vien_orgol = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
+	country_prestige_add = 100
+	country_influence_multi = 0.5
+	country_acceptance_homeland_add = 15
+}
+rose_water = {
+	icon = gfx/interface/icons/timed_modifier_icons/unused/modifier_explosion_positive.dds
+	country_prestige_add = 100
+	country_authority_per_subject_add = 5
+	country_support_separatism_resistance_mult = 1
+	country_support_separatism_strength_mult = -1
+}
+mini_engine = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
+	country_prestige_add = 100
+	country_company_construction_efficiency_bonus_add = 0.25
+	country_company_throughput_bonus_add = 0.25
+}
+valencian_silk = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_prestige_add = 100
+	country_coup_resistance_add = 5
+}
+norweigan_cape = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_prestige_add = 100
+	country_liberty_desire_of_subjects_add = -3
+	country_legitimacy_headofstate_add = 5
+}
+
+
+queen_victoria_mod_m = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	character_popularity_add = 100
+	state_colony_growth_speed_mult = 1
+	
+	state_loyalists_from_political_movements_mult = 0.15
+	state_radicals_from_political_movements_mult = -0.2
+	country_loan_interest_rate_mult = -0.5
+}
+
+albert_modifier = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_tech_research_speed_mult = 0.25
+
+}

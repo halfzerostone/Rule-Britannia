@@ -1,0 +1,36 @@
+﻿je_coronation_vic = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+	group = je_group_historical_content
+
+	immediate = {
+		if={
+			limit = {
+				is_ai = no
+			}
+		}
+		hidden_effect = {
+		trigger_event = {
+			id = coronation_vic.1
+			days = 7
+		}
+		}
+	}
+	
+	scripted_button = public_parade_button
+	scripted_button = scottish_crown
+	scripted_button = wales_travel
+	scripted_button = ireland_travel
+	scripted_button = expand_railway
+
+	timeout = 90
+	weight = 1500
+on_timeout = {
+        # 이 이벤트 실행 (이벤트 ID 작성)
+        trigger_event = {
+			id = coronation_vic.14
+        }
+    }
+    should_be_pinned_by_default_uninvolved_or_context = yes
+	display_progressbar_as_months = yes
+}

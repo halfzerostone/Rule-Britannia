@@ -1,0 +1,12 @@
+{
+  "name" : "Rule Britannia",
+	"id" : "RBR",
+  "version" : "1.0",
+  "supported_game_version" : "1.*",
+  "short_description" : "Adds more journal entries for Great britain.",
+  "tags" : [],
+  "relationships" : [],
+  "game_custom_data" : {
+    "multiplayer_synchronized" : true
+  }
+}

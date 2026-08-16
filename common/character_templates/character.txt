@@ -1,0 +1,161 @@
+﻿RUS_sergei_stroganov = {
+	first_name = "SG"
+	last_name = "Stroganov"
+	historical = yes
+	culture = cu:russian
+	birth_date = 1794.11.8
+	dna = dna_sergei_stroganov
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_INGRIA
+	
+	traits = {
+		romantic
+		expert_political_operator
+		imposing
+		straganov_count
+	}	
+	on_created = {
+		set_variable = stroganov_var
+	}
+}
+FRA_Soult = {
+	first_name = "NJDD"
+	last_name = "Soult"
+	historical = yes
+	culture = cu:french
+	birth_date = 1769.3.29
+	dna = dna_nicolas_soult
+	interest_group = ig_armed_forces
+	ideology = ideology_traditionalist
+	home_region = STATE_LANGUEDOC
+	
+	traits = {
+		cautious
+		tactful
+		persistent
+		honorable
+		napoleons_marechal
+	}
+	on_created = {
+		set_variable = soult_var
+	}
+}
+PRU_MvP = {
+	first_name = "Wilhelm"
+	last_name = "MvP"
+	historical = yes
+	culture = cu:north_german
+	birth_date = 1783.8.1
+	dna = dna_w_MvP
+	interest_group = ig_armed_forces
+	ideology = ideology_royalist
+	home_region = STATE_POMERANIA
+	
+	traits = {
+		meticulous
+		tactful
+		persistent
+	}
+	on_created = {
+		set_variable = MvP_var
+	}
+}
+AUS_FPS = {
+	first_name = "Prince_Friedrich"
+	last_name = "FPS"
+	historical = yes
+	culture = cu:south_german
+	birth_date = 1800.9.30
+	dna = dna_FPS
+	interest_group = ig_armed_forces
+	ideology = ideology_traditionalist
+	home_region = STATE_SAXONY
+	
+	traits = {
+		tactful
+		persistent
+		ruthless
+	}
+	on_created = {
+		set_variable = FPS_var
+	}
+}
+OTO_AFP = {
+	first_name = "AF"
+	last_name = "Pasha"
+	historical = yes
+	culture = cu:turkish
+	birth_date = 1801.1.1
+	dna = dna_mehmed_emin_rauf_pasha
+	interest_group = ig_industrialists
+	ideology = ideology_modernizer_leader
+	home_region = STATE_EAST_AEGEAN_ISLANDS
+	
+	traits = {
+		tactful
+		persistent
+		engineer
+		master_bureaucrat
+	}
+	on_created = {
+		set_variable = AFP_var
+	}
+}
+ESP_Osuna = {
+	first_name = "MTGIBS"
+	last_name = "OsunaDuke"
+	historical = yes
+	culture = cu:spanish
+	birth_date = 1814.7.19
+	dna = dna_manuel_gutierrez_de_la_concha 
+	interest_group = ig_armed_forces
+	ideology = ideology_modernizer
+	home_region = STATE_NEW_CASTILE
+	
+	traits = {
+		tactful
+		persistent
+		masterful_diplomat
+	}
+	on_created = {
+		set_variable = MTGIBS_var
+	}
+}
+SWE_gustav = {
+	first_name = "Gustav"
+	last_name = "AfNordin"
+	historical = yes
+	culture = cu:swedish
+	birth_date = 1799.12.6
+	dna = dna_lars_margnus_ericsson
+	interest_group = ig_intelligentsia
+	ideology = ideology_modernizer
+	home_region = STATE_NORRLAND
+	
+	traits = {
+		persistent
+		masterful_diplomat
+	}
+	on_created = {
+		set_variable = GAfNordin_var
+	}
+}
+GBR_albert = {
+	first_name = "Albert"
+	last_name = "of_Saxe-Coburg-Gotha"
+	historical = yes
+	culture = cu:north_german
+	birth_date = 1819.8.26
+	dna = dna_albert
+	interest_group = ig_intelligentsia
+	ideology = ideology_modernizer_leader
+	home_region = STATE_SAXONY
+	#나중에 add_role = 국서 할것
+	traits = {
+		meticulous
+		romantic
+		innovative
+
+	}
+}

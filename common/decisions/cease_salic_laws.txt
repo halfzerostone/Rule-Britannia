@@ -1,0 +1,42 @@
+﻿cease_salic_law = {
+	is_shown = {
+		c:GBR ?= ROOT
+		
+			limit = {
+				exists = c:HAN
+			}
+			c:HAN = {
+                    is_subject_of = ROOT
+                    subject_type = personal_union
+                }
+		NOT = { has_variable = hannover_salic_law_ceased }
+	}
+
+	possible = {
+		c:GBR = ROOT
+			c:HAN = {
+                    is_subject_of = ROOT
+                    subject_type = personal_union
+                }
+	}
+	when_taken = {
+		set_variable = hannover_salic_law_ceased
+		c:HAN = {
+            activate_law = law_type:law_women_own_property
+			add_modifier = {
+				name = hannover_salic_law_ceased
+				days = 365
+			}
+        }
+		ROOT = {
+			add_modifier = {
+				name = modifier_ceased_salic_law
+				days = 365
+			}
+		}
+	}
+		
+	ai_chance = {
+		value = 0
+	}
+}

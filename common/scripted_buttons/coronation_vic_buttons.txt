@@ -1,0 +1,141 @@
+public_parade_button = {
+	name = public_parade_button
+	desc = public_parade_button_desc
+
+	possible = {
+		text = parade_made_choice_tt
+		NOR = {
+			has_variable = public_parade_button_var
+		}
+	}
+	selected = {
+		has_variable = public_parade_button_var
+	}
+	effect = {
+		custom_tooltip = we_chose_this_parade_tt
+		set_variable = public_parade_button_var
+
+			add_modifier = {
+				name = public_parade_modifier
+				days = long_modifier_time
+			}
+			add_treasury = -50000
+	}
+}
+scottish_crown = {
+	name = scottish_crown
+	desc = scottish_crown_d
+
+	possible = {
+		text = scottish_crowned_tt
+		NOR = {
+			has_variable = scottish_crowned_var
+		}
+	}
+	selected = {
+		has_variable = scottish_crowned_var
+	}
+	effect = {
+		custom_tooltip = scottish_crowned
+		set_variable = scottish_crowned_var
+		hidden_effect = {
+		trigger_event = {
+			id = coronation_vic.11
+		}
+		}
+		add_treasury = -35000
+	}
+}
+wales_travel = {
+	name = wales_travel
+	desc = wales_travel_d
+
+	possible = {
+		text = wales_traveled_tt
+		NOR = {
+			has_variable = wales_traveled_var
+		}
+	}
+	selected = {
+		has_variable = wales_traveled_var
+	}
+	effect = {
+		custom_tooltip = wales_traveled
+		set_variable = wales_traveled_var
+		hidden_effect = {
+		trigger_event = {
+			id = coronation_vic.12
+			days = 7
+		}
+		}
+		add_treasury = -35000
+	}
+}
+ireland_travel = {
+	name = ire_travel
+	desc = ire_travel_d
+
+	possible = {
+		text = ire_traveled_tt
+		NOR = {
+			has_variable = ire_traveled_var
+		}
+	}
+	selected = {
+		has_variable = ire_traveled_var
+	}
+	effect = {
+		custom_tooltip = ire_traveled
+		set_variable = ire_traveled_var
+		hidden_effect = {
+			s:STATE_MUNSTER.region_state:GBR ?= {
+				set_hub_name = {
+					type = city
+					name = HUB_NAME_STATE_MUNSTER_city_QUEENSTOWN
+				}
+			}
+			trigger_event = {
+				id = coronation_vic.13
+				days = 7
+			}
+		
+		}
+		add_treasury = -65000
+	}
+}
+
+expand_railway = {
+	name = expand_railway
+	desc = expand_railway_d
+
+	possible = {
+		text = expand_railway_tt
+		NOR = {
+			has_variable = expand_railway_var
+		}
+	}
+	selected = {
+		has_variable = expand_railway_var
+	}
+	effect = {
+	hidden_effect = {
+		every_scope_state = {
+			limit = {
+				has_homeland = cu:british
+			}
+
+			create_building = {
+				building = building_railway
+				level = 1
+			}
+		}
+		
+		custom_tooltip = expand_railway
+		set_variable = expand_railway_var
+		hidden_effect = {
+			
+		}
+		add_treasury = -65000
+	}
+	}
+}
